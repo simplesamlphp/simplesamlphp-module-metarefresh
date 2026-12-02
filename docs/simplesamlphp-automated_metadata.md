@@ -123,25 +123,25 @@ $config = [
                     'certificates' => [
                         'SURFconext-metadata-signer.pem',
                     ],
-                ],
-            ],
-            'attributewhitelist' => [
-                [
-                    '#EntityAttributes#' => [
-                        '#urn:oasis:names:tc:SAML:attribute:assurance-certification#'
-                         => ['#https://refeds.org/sirtfi#'],
-                        '#http://macedir.org/entity-category-support#'
-                         => ['#http://refeds.org/category/research-and-scholarship#'],
-                    ],
-                ],
-                [
-                    '#RegistrationInfo#' => [
-                        '#registrationAuthority#'
-                        => '#http://www.surfconext.nl/#',
-                    ],
-                    '#EntityAttributes#' => [
-                        '#urn:oasis:names:tc:SAML:attribute:assurance-certification#'
-                        => ['#https://refeds.org/sirtfi#'],
+                    'attributewhitelist' => [
+                        [
+                            '#EntityAttributes#' => [
+                                '#urn:oasis:names:tc:SAML:attribute:assurance-certification#'
+                                 => ['#https://refeds.org/sirtfi#'],
+                                '#http://macedir.org/entity-category-support#'
+                                 => ['#http://refeds.org/category/research-and-scholarship#'],
+                            ],
+                        ],
+                        [
+                            '#RegistrationInfo#' => [
+                                '#registrationAuthority#'
+                                => '#http://www.surfconext.nl/#',
+                            ],
+                            '#EntityAttributes#' => [
+                                '#urn:oasis:names:tc:SAML:attribute:assurance-certification#'
+                                => ['#https://refeds.org/sirtfi#'],
+                            ],
+                        ],
                     ],
                 ],
             ],
