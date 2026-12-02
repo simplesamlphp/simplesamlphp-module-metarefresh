@@ -123,25 +123,25 @@ $config = [
                     'certificates' => [
                         'SURFconext-metadata-signer.pem',
                     ],
-                ],
-            ],
-            'attributewhitelist' => [
-                [
-                    '#EntityAttributes#' => [
-                        '#urn:oasis:names:tc:SAML:attribute:assurance-certification#'
-                         => ['#https://refeds.org/sirtfi#'],
-                        '#http://macedir.org/entity-category-support#'
-                         => ['#http://refeds.org/category/research-and-scholarship#'],
-                    ],
-                ],
-                [
-                    '#RegistrationInfo#' => [
-                        '#registrationAuthority#'
-                        => '#http://www.surfconext.nl/#',
-                    ],
-                    '#EntityAttributes#' => [
-                        '#urn:oasis:names:tc:SAML:attribute:assurance-certification#'
-                        => ['#https://refeds.org/sirtfi#'],
+                    'attributewhitelist' => [
+                        [
+                            '#EntityAttributes#' => [
+                                '#urn:oasis:names:tc:SAML:attribute:assurance-certification#'
+                                 => ['#https://refeds.org/sirtfi#'],
+                                '#http://macedir.org/entity-category-support#'
+                                 => ['#http://refeds.org/category/research-and-scholarship#'],
+                            ],
+                        ],
+                        [
+                            '#RegistrationInfo#' => [
+                                '#authority#'
+                                => '#http://www.surfconext.nl/#',
+                            ],
+                            '#EntityAttributes#' => [
+                                '#urn:oasis:names:tc:SAML:attribute:assurance-certification#'
+                                => ['#https://refeds.org/sirtfi#'],
+                            ],
+                        ],
                     ],
                 ],
             ],
@@ -230,7 +230,7 @@ Each metadata source has the following options:
     EntityAttributes, such as the `https://refeds.org/sirtfi` assurance-certification _and_
     `http://refeds.org/category/research-and-scholarship` entity-category.
     Another example is filtering identity providers from a specific federation, by filtering on specific values of the
-    registrationAuthority inside the RegistrationInfo.
+    authority inside the RegistrationInfo.
 
 After you have configured the metadata sources, you need to give the
 web-server write access to the output directories. Following the previous example:
