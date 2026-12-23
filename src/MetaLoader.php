@@ -411,7 +411,7 @@ class MetaLoader
                         ));
                         unset($sourceState['last-modified']);
                         unset($sourceState['etag']);
-                        $rawheader .= 'Cache-Control: max-age=0' . "\r\n";
+                        $headers['Cache-Control'] = 'Cache-Control: max-age=0';
                     }
                 }
 
